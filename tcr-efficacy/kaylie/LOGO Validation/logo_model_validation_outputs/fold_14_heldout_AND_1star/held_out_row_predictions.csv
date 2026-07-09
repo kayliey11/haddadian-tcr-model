@@ -1,0 +1,6 @@
+TCR,TCR_group,source,ns,trial,label,fold,pred_label_row_level,prob_ineffective,prob_mixed,prob_effective
+AND_1*,AND_1,50,200ns,trial1,1,14,1,0.12870896,0.8180434,0.053247675
+AND_1*,AND_1,60,200ns,trial1,1,14,1,0.14460096,0.71785957,0.13753954
+AND_1*,AND_1,70,200ns,trial1,1,14,1,0.1379895,0.7234079,0.1386026
+AND_1*,AND_1,80,200ns,trial1,1,14,1,0.36681396,0.53662896,0.096557096
+AND_1*,AND_1,90,200ns,trial1,1,14,1,0.3176884,0.6143363,0.06797528

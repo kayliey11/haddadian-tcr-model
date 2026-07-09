@@ -1,0 +1,5 @@
+"TCR","TCRα_p_Contact","TCRβ_p_Contact","TCRα_MHC_Contact","TCRβ_MHC_Contact","MHCα_p_Contact","MHCβ_p_Contact","TCRα_p_Correlation","TCRβ_p_Correlation","TCRα_MHC_Correlation","TCRβ_MHC_Correlation","MHCα_p_Correlation","MHCβ_p_Correlation","TCRα_p_Hbond","TCRβ_p_Hbond","TCRα_MHC_Hbond","TCRβ_MHC_Hbond","MHCα_p_Hbond","MHCβ_p_Hbond"
+"5C-C7_1*",9,1,8,0,21,0,6,2,14,1,12,16,0,0,1,0,3,3
+"AND_1*",9,6,2,3,25,0,11,8,2,6,27,0,2,0,0,0,2,0
+"M2-3_1**",7,0,11,6,26,0,4,0,15,1,1,4,0,0,0,0,4,4
+"M4-3_1**",9,10,10,15,26,0,2,11,17,11,12,9,1,4,0,0,3,5

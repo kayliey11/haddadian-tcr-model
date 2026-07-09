@@ -1,0 +1,5 @@
+TCR,TCR_group,prob_ineffective,prob_mixed,prob_effective,pred_prob_col,pred_label,pred_class_name,label,correct
+M4-3_1**,M4-3_1,0.38508672,0.6001596,0.014753675,prob_mixed,1,Mixed,2,False
+5C-C7_1*,5C-C7_1,0.7575572,0.23442647,0.008016278,prob_ineffective,0,Ineffective,1,False
+M2-3_1**,M2-3_1,0.9088376,0.08669065,0.004471748,prob_ineffective,0,Ineffective,2,False
+AND_1*,AND_1,0.9691189,0.030138794,0.00074226834,prob_ineffective,0,Ineffective,1,False

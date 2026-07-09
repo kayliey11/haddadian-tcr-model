@@ -1,0 +1,5 @@
+"TCR","TCR_p_Contact","TCR_MHC_Contact","MHC_p_Contact","TCR_p_Correlation","TCR_MHC_Correlation","MHC_p_Correlation","TCR_p_Hbond","TCR_MHC_Hbond","MHC_p_Hbond"
+"5C-C7_1*",11,12,21,8,15,28,0,1,6
+"AND_1*",16,6,27,19,8,27,2,1,2
+"M2-3_1**",9,21,27,4,16,5,0,2,11
+"M4-3_1**",20,30,29,13,28,21,6,2,11
