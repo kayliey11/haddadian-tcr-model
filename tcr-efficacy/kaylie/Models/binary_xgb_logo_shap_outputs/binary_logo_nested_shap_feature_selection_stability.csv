@@ -1,0 +1,10 @@
+feature,n_folds_selected,selection_frequency
+TCRα_MHC_Hbond,12,1.0
+MHCβ_p_Hbond,12,1.0
+TCRα_p_Contact,11,0.9166666666666666
+TCRα_p_Hbond,8,0.6666666666666666
+TCRβ_MHC_Hbond,7,0.5833333333333334
+TCRβ_MHC_Contact,5,0.4166666666666667
+TCRα_MHC_Correlation,3,0.25
+MHCα_p_Contact,1,0.08333333333333333
+TCRα_MHC_Contact,1,0.08333333333333333

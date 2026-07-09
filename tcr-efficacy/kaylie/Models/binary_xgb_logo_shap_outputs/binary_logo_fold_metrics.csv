@@ -1,0 +1,13 @@
+fold,held_out_TCR,held_out_group,true_label,true_label_binary,n_train_TCRs,n_test_TCRs,n_train_rows,n_test_rows,train_accuracy,test_accuracy_row_level,accuracy_gap_row_level,train_logloss,test_logloss_row_level,logloss_gap_row_level,train_AUROC,train_AUPRC,feature_selection_mode,top_k_features,selected_features
+1,10,10,0,0,11,1,55,5,1.0,1.0,0.0,0.04485402035254193,0.012238161200942892,-0.032615859151599036,1.0,1.0,nested_shap_topk,5,TCRα_MHC_Hbond|MHCβ_p_Hbond|TCRα_p_Contact|TCRα_p_Hbond|TCRβ_MHC_Hbond
+2,11*,11,1,0,11,1,55,5,1.0,0.0,1.0,0.03992249058799816,1.4463429541492563,1.406420463561258,1.0,1.0000000000000002,nested_shap_topk,5,TCRα_MHC_Hbond|TCRβ_MHC_Hbond|MHCβ_p_Hbond|TCRα_p_Contact|TCRβ_MHC_Contact
+3,12**,12,2,1,11,1,55,5,1.0,1.0,0.0,0.03355172084747492,0.1132379819299428,0.07968626108246789,1.0,0.9999999999999999,nested_shap_topk,5,TCRα_MHC_Hbond|MHCβ_p_Hbond|TCRα_p_Contact|TCRβ_MHC_Hbond|TCRα_MHC_Correlation
+4,13**,13,2,1,11,1,55,5,1.0,1.0,0.0,0.03868916766035295,0.08460391583736507,0.04591474817701212,1.0,1.0,nested_shap_topk,5,TCRα_MHC_Hbond|MHCβ_p_Hbond|TCRα_p_Contact|TCRβ_MHC_Hbond|TCRβ_MHC_Contact
+5,14*,14,1,0,11,1,55,5,1.0,1.0,0.0,0.040129967152586765,0.2046441554373199,0.16451418828473313,1.0,1.0,nested_shap_topk,5,MHCβ_p_Hbond|TCRα_MHC_Hbond|TCRα_p_Contact|TCRα_p_Hbond|TCRβ_MHC_Contact
+6,15*,15,1,0,11,1,55,5,1.0,1.0,0.0,0.04024094302077152,0.1960078944667725,0.15576695144600097,1.0,1.0,nested_shap_topk,5,MHCβ_p_Hbond|TCRα_MHC_Hbond|TCRα_p_Contact|TCRα_p_Hbond|TCRβ_MHC_Hbond
+7,16*,16,1,0,11,1,55,5,1.0,0.0,1.0,0.04410760228435074,1.3266123276947401,1.2825047254103894,1.0,1.0,nested_shap_topk,5,TCRα_MHC_Hbond|MHCβ_p_Hbond|TCRα_p_Hbond|TCRα_p_Contact|TCRβ_MHC_Contact
+8,6**,6,2,1,11,1,55,5,1.0,1.0,0.0,0.038343275550476806,0.04257041372964915,0.004227138179172342,1.0,1.0,nested_shap_topk,5,TCRα_MHC_Hbond|MHCβ_p_Hbond|TCRα_p_Contact|TCRβ_MHC_Hbond|TCRβ_MHC_Contact
+9,7,7,0,0,11,1,55,5,1.0,1.0,0.0,0.04330851135443261,0.12385569449159628,0.08054718313716366,1.0,1.0000000000000002,nested_shap_topk,5,MHCβ_p_Hbond|TCRα_MHC_Hbond|TCRα_p_Hbond|TCRβ_MHC_Hbond|MHCα_p_Contact
+10,7_1GLY,7_1GLY,0,0,11,1,55,5,1.0,1.0,0.0,0.04009267930131345,0.046104618053678055,0.006011938752364603,1.0,1.0,nested_shap_topk,5,TCRα_MHC_Hbond|MHCβ_p_Hbond|TCRα_p_Contact|TCRα_p_Hbond|TCRα_MHC_Correlation
+11,8,8,0,0,11,1,55,5,1.0,1.0,0.0,0.04245587204151823,0.05089357033595474,0.00843769829443651,1.0,1.0000000000000002,nested_shap_topk,5,TCRα_MHC_Hbond|MHCβ_p_Hbond|TCRα_p_Hbond|TCRα_p_Contact|TCRα_MHC_Correlation
+12,9**,9,2,1,11,1,55,5,1.0,1.0,0.0,0.036791279158146374,0.21338574635949098,0.1765944672013446,1.0,1.0,nested_shap_topk,5,TCRα_MHC_Hbond|MHCβ_p_Hbond|TCRα_p_Hbond|TCRα_p_Contact|TCRα_MHC_Contact
