@@ -1,0 +1,13 @@
+TCR,TCR_group,LOGO_group,source,source_int,threshold,ns,trial,dataset,label,label_binary,fold,prob_effective,prob_other,pred_label_binary_row_level,correct_row_level
+10,10,10,70,70,70,200ns,trial1,gamd,0,0,1,0.037685227,0.9623148,0,True
+11*,11,11,70,70,70,200ns,trial1,gamd,1,0,2,0.77983946,0.22016054,1,False
+12**,12,12,70,70,70,200ns,trial1,gamd,2,1,3,0.35826898,0.641731,0,False
+13**,13,13,70,70,70,200ns,trial1,gamd,2,1,4,0.64350116,0.35649884,1,True
+14*,14,14,70,70,70,200ns,trial1,gamd,1,0,5,0.8853808,0.114619195,1,False
+15*,15,15,70,70,70,200ns,trial1,gamd,1,0,6,0.4130445,0.5869555,0,True
+16*,16,16,70,70,70,200ns,trial1,gamd,1,0,7,0.84324706,0.15675294,1,False
+6**,6,6,70,70,70,200ns,trial1,gamd,2,1,8,0.85049367,0.14950633,1,True
+7,7,7_family,70,70,70,200ns,trial1,gamd,0,0,9,0.33746496,0.6625351,0,True
+7_1GLY,7_1GLY,7_family,70,70,70,200ns,trial1,gamd,0,0,9,0.21968572,0.78031427,0,True
+8,8,8,70,70,70,200ns,trial1,gamd,0,0,10,0.43960106,0.56039894,0,True
+9**,9,9,70,70,70,200ns,trial1,gamd,2,1,11,0.6267788,0.37322122,1,True

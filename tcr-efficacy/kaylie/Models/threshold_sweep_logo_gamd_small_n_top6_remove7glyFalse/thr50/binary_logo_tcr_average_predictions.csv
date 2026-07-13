@@ -1,0 +1,13 @@
+TCR,TCR_group,LOGO_group,dataset,label,label_binary,prob_other,prob_effective,prob_effective_std,n_prediction_rows,n_thresholds,pred_label_binary,correct
+14*,14,14,gamd,1,0,0.12497467,0.87502533,,1,1,1,False
+12**,12,12,gamd,2,1,0.20202464,0.79797536,,1,1,1,True
+11*,11,11,gamd,1,0,0.24290109,0.7570989,,1,1,1,False
+6**,6,6,gamd,2,1,0.2789933,0.7210067,,1,1,1,True
+15*,15,15,gamd,1,0,0.36490864,0.63509136,,1,1,1,False
+8,8,8,gamd,0,0,0.44510496,0.55489504,,1,1,1,False
+16*,16,16,gamd,1,0,0.72006226,0.2799377,,1,1,0,True
+13**,13,13,gamd,2,1,0.82014835,0.17985167,,1,1,0,False
+7,7,7_family,gamd,0,0,0.8598574,0.1401426,,1,1,0,True
+7_1GLY,7_1GLY,7_family,gamd,0,0,0.8808236,0.119176365,,1,1,0,True
+9**,9,9,gamd,2,1,0.88983154,0.11016845,,1,1,0,False
+10,10,10,gamd,0,0,0.9117145,0.088285506,,1,1,0,True
