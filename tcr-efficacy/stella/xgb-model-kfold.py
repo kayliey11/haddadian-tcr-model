@@ -22,22 +22,22 @@ feature_cols = [
     # "TCRβ_p_Contact", # 15th
     # "TCRα_MHC_Contact", # 14th
     # "TCRβ_MHC_Contact", # 11th
-    "MHCα_p_Contact", # 5th
+    #"MHCα_p_Contact", # 5th
     # "MHCβ_p_Contact", # 9th
 
     "TCRα_p_Correlation", # 1st
     "TCRβ_p_Correlation", # 3rd
-    # "TCRα_MHC_Correlation", # 13th
-    # "TCRβ_MHC_Correlation", # 10th
+    "TCRα_MHC_Correlation", # 13th
+    "TCRβ_MHC_Correlation", # 10th
     "MHCα_p_Correlation", # 2nd
     "MHCβ_p_Correlation", # 4th
 
-    # "TCRα_p_Hbond", # 7th
-    # "TCRβ_p_Hbond", # 16th
+    "TCRα_p_Hbond", # 7th
+    "TCRβ_p_Hbond", # 16th
     "TCRα_MHC_Hbond", # 6th
-    # "TCRβ_MHC_Hbond", # 12th
-    # "MHCα_p_Hbond", # 17th
-    # "MHCβ_p_Hbond" # 18th
+    "TCRβ_MHC_Hbond", # 12th
+    "MHCα_p_Hbond", # 17th
+    "MHCβ_p_Hbond" # 18th
 ]
 
 cb = sns.color_palette("colorblind", n_colors=8)

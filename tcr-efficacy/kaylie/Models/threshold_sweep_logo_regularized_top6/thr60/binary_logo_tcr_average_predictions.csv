@@ -1,0 +1,12 @@
+TCR,TCR_group,dataset,label,label_binary,prob_other,prob_effective,pred_label_binary,correct
+7,7,known,0,0,0.4967568,0.5032432,1,False
+8,8,known,0,0,0.4967568,0.5032432,1,False
+12**,12,known,2,1,0.49861598,0.501384,1,True
+13**,13,known,2,1,0.49861598,0.501384,1,True
+9**,9,known,2,1,0.49886143,0.50113857,1,True
+10,10,known,0,0,0.49903035,0.50096965,1,False
+11*,11,known,1,0,0.49903035,0.50096965,1,False
+14*,14,known,1,0,0.4998802,0.5001198,1,False
+15*,15,known,1,0,0.4998802,0.5001198,1,False
+16*,16,known,1,0,0.4998802,0.5001198,1,False
+6**,6,known,2,1,0.5133492,0.4866508,0,False

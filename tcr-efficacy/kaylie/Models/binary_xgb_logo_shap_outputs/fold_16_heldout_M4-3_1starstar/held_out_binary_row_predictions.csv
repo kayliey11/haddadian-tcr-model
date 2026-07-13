@@ -1,0 +1,6 @@
+TCR,TCR_group,source,source_int,threshold,ns,trial,dataset,label,label_binary,fold,prob_effective,prob_other,pred_label_binary_row_level,correct_row_level
+M4-3_1**,M4-3_1,50,50,50,200ns,trial1,MCC,2,1,16,0.91337943,0.08662057,1,True
+M4-3_1**,M4-3_1,60,60,60,200ns,trial1,MCC,2,1,16,0.91337943,0.08662057,1,True
+M4-3_1**,M4-3_1,70,70,70,200ns,trial1,MCC,2,1,16,0.93763274,0.06236726,1,True
+M4-3_1**,M4-3_1,80,80,80,200ns,trial1,MCC,2,1,16,0.93832254,0.061677456,1,True
+M4-3_1**,M4-3_1,90,90,90,200ns,trial1,MCC,2,1,16,0.93832254,0.061677456,1,True

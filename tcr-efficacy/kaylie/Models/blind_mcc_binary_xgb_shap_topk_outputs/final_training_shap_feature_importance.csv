@@ -1,0 +1,5 @@
+feature,mean_abs_shap,rank,selected,selection_mode,top_k,context
+TCRα_MHC_Hbond,1.7613525,1,True,final_shap_topk,5,final_training_on_all_original_tcrs
+MHCβ_p_Hbond,1.6429073,2,True,final_shap_topk,5,final_training_on_all_original_tcrs
+TCRα_p_Contact,0.32397017,3,True,final_shap_topk,5,final_training_on_all_original_tcrs
+TCRα_p_Hbond,0.2982049,4,True,final_shap_topk,5,final_training_on_all_original_tcrs

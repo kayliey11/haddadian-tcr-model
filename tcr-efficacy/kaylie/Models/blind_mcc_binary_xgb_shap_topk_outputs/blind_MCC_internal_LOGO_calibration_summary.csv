@@ -1,0 +1,2 @@
+mcc_uncalibrated_min,mcc_uncalibrated_max,mcc_platt_calibrated_min,mcc_platt_calibrated_max,mcc_all_uncalibrated_below_0.5,mcc_all_platt_calibrated_below_0.5
+0.021497171372175217,0.07999353855848312,0.002155749203332889,0.01249325203633423,True,True

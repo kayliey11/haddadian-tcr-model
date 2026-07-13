@@ -1,0 +1,16 @@
+TCR_display,TCR_group,label_binary,dataset_type,mean_prob_effective,std_prob_effective,min_prob_effective,max_prob_effective,mean_raw_margin,n_threshold_rows,true_class,plot_label
+6**,6,1.0,original_train,0.97531545,0.0050160135,0.9670368,0.980736,3.6919327,5,Effective,6** | Effective
+13**,13,1.0,original_train,0.9619648,0.003282234,0.9604969,0.9678362,3.2337012,5,Effective,13** | Effective
+12**,12,1.0,original_train,0.9606239,0.010497143,0.94953454,0.97028416,3.2227886,5,Effective,12** | Effective
+9**,9,1.0,original_train,0.9339635,0.044025756,0.85520786,0.95365244,2.7745137,5,Effective,9** | Effective
+M4-3_1,M4-3_1,,blind_MCC,0.07999354,0.08236199,0.015822021,0.17017566,-2.9795368,5,Blind MCC,M4-3_1 | Blind MCC
+14*,14,0.0,original_train,0.07630787,0.0,0.07630787,0.07630787,-2.4936028,5,Other,14* | Other
+11*,11,0.0,original_train,0.07025062,0.024352748,0.028602228,0.093031704,-2.6546743,5,Other,11* | Other
+15*,15,0.0,original_train,0.060252704,0.03655637,0.029450467,0.09986142,-2.8998458,5,Other,15* | Other
+M2-3_1,M2-3_1,,blind_MCC,0.04370638,0.038505882,0.0110006975,0.093031704,-3.4702122,5,Blind MCC,M2-3_1 | Blind MCC
+8,8,0.0,original_train,0.034043603,0.0121672815,0.028602228,0.055809096,-3.3858795,5,Other,8 | Other
+5C-C7_1,5C-C7_1,,blind_MCC,0.030646393,0.026085429,0.0110006975,0.07653973,-3.6773648,5,Blind MCC,5C-C7_1 | Blind MCC
+16*,16,0.0,original_train,0.028602228,0.0,0.028602228,0.028602228,-3.5252514,5,Other,16* | Other
+7,7,0.0,original_train,0.027203232,0.0,0.027203232,0.027203232,-3.5768394,5,Other,7 | Other
+AND_1,AND_1,,blind_MCC,0.021497171,0.0060065705,0.0110006975,0.024862662,-3.8611252,5,Blind MCC,AND_1 | Blind MCC
+10,10,0.0,original_train,0.0110006975,0.0,0.0110006975,0.0110006975,-4.498735,5,Other,10 | Other

@@ -1,0 +1,5 @@
+feature,n_folds_selected,selection_frequency
+TCRα_p_Contact,11,1.0
+TCRβ_p_Contact,11,1.0
+MHCα_p_Hbond,11,1.0
+TCRβ_MHC_Hbond,11,1.0

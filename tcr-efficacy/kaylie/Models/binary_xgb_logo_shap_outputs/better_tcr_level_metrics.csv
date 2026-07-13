@@ -1,0 +1,2 @@
+n_TCRs,n_effective,n_other,threshold,accuracy,balanced_accuracy,precision_effective,recall_effective_sensitivity,specificity_other,f1_effective,matthews_corrcoef,brier_score,log_loss,AUROC,AUPRC,baseline_AUROC_random,baseline_AUPRC_prevalence,AUROC_above_baseline,AUPRC_above_baseline
+12,4,8,0.5,0.8333333333333334,0.875,0.6666666666666666,1.0,0.75,0.8,0.7071067811865476,0.07908661436729437,0.2909785552305091,1.0,1.0,0.5,0.3333333333333333,0.5,0.6666666666666667

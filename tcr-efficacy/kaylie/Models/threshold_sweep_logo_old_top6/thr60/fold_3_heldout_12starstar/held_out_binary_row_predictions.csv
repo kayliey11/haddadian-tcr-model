@@ -1,0 +1,2 @@
+TCR,TCR_group,source,source_int,threshold,ns,trial,dataset,label,label_binary,fold,prob_effective,prob_other,pred_label_binary_row_level,correct_row_level
+12**,12,60,60,60,200ns,trial1,gamd,2,1,3,0.8623643,0.13763571,1,True
