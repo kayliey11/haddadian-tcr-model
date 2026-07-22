@@ -1,2 +1,0 @@
-TCR,TCR_group,dataset,label,label_binary,prob_other,prob_effective,pred_label_binary,correct
-14*,14,known,1,0,0.49614286,0.5038571,1,False

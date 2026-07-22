@@ -1,2 +1,0 @@
-known_effective_min_prob,known_effective_max_prob,known_other_min_prob,known_other_max_prob,mcc_min_prob,mcc_max_prob,mcc_all_below_0.5,mcc_all_margins_negative
-0.9339634776115417,0.9753154516220093,0.011000697501003742,0.07630787044763565,0.021497171372175217,0.07999353855848312,True,True

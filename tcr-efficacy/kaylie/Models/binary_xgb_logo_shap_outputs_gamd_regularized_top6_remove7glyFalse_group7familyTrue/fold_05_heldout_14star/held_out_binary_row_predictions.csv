@@ -1,6 +1,0 @@
-TCR,TCR_group,LOGO_group,source,source_int,threshold,ns,trial,dataset,label,label_binary,fold,prob_effective,prob_other,pred_label_binary_row_level,correct_row_level
-14*,14,14,50,50,50,200ns,trial1,gamd,1,0,5,0.58608687,0.41391313,1,False
-14*,14,14,60,60,60,200ns,trial1,gamd,1,0,5,0.58608687,0.41391313,1,False
-14*,14,14,70,70,70,200ns,trial1,gamd,1,0,5,0.69966453,0.30033547,1,False
-14*,14,14,80,80,80,200ns,trial1,gamd,1,0,5,0.7007542,0.29924577,1,False
-14*,14,14,90,90,90,200ns,trial1,gamd,1,0,5,0.50928575,0.49071425,1,False

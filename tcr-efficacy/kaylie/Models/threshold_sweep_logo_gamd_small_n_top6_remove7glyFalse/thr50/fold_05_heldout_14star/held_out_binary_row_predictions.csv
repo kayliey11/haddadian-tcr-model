@@ -1,2 +1,0 @@
-TCR,TCR_group,LOGO_group,source,source_int,threshold,ns,trial,dataset,label,label_binary,fold,prob_effective,prob_other,pred_label_binary_row_level,correct_row_level
-14*,14,14,50,50,50,200ns,trial1,gamd,1,0,5,0.87502533,0.12497467,1,False

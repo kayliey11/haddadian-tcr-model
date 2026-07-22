@@ -1,4 +1,0 @@
-TCRα_MHC_Hbond
-MHCβ_p_Hbond
-TCRα_p_Contact
-TCRα_p_Hbond

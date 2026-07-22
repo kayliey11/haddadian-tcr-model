@@ -1,2 +1,0 @@
-TCR,TCR_group,dataset,label,label_binary,prob_other,prob_effective,pred_label_binary,correct
-M4-3_1**,M4-3_1,MCC,2,1,0.07179266,0.9282073,1,True

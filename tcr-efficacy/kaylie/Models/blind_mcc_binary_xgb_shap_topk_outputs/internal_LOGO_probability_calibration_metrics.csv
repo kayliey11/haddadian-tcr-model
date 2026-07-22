@@ -1,2 +1,0 @@
-uncalibrated_brier,platt_calibrated_brier,uncalibrated_log_loss,platt_calibrated_log_loss,uncalibrated_AUROC,platt_calibrated_AUROC,uncalibrated_AUPRC,platt_calibrated_AUPRC
-0.05753265231042539,0.024766940996354278,0.215372881940728,0.12116577353477019,1.0,1.0,1.0,1.0

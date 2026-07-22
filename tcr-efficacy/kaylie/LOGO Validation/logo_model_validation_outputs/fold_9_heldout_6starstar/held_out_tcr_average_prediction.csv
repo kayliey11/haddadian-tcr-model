@@ -1,2 +1,0 @@
-TCR,TCR_group,label,prob_ineffective,prob_mixed,prob_effective,pred_prob_col,pred_label,correct
-6**,6,2,0.04864319,0.06572647,0.8856303,prob_effective,2,True

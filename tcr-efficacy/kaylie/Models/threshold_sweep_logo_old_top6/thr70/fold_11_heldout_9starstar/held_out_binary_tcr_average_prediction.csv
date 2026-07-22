@@ -1,2 +1,0 @@
-TCR,TCR_group,dataset,label,label_binary,prob_other,prob_effective,pred_label_binary,correct
-9**,9,gamd,2,1,0.83629704,0.163703,0,False

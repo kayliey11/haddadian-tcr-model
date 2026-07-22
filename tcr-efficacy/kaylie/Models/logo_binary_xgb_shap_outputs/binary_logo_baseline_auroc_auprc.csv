@@ -1,2 +1,0 @@
-model_AUROC,baseline_AUROC_random,AUROC_above_baseline,model_AUPRC,baseline_AUPRC_prevalence,AUPRC_above_baseline,n_effective_TCRs,n_other_TCRs,n_total_TCRs,positive_prevalence
-0.85,0.5,0.35,0.8626373626373627,0.375,0.4876373626373627,6,10,16,0.375
